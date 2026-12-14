@@ -13,11 +13,8 @@ An automated pipeline that uses TTC subway delay data (2014–present) from the 
 - [ ] Automate with GitHub Actions
 
 ## Data quirks found
-(2–3 bullets: the mislabeled XLSX/CSV files, the empty
-last_modified field, the duplicate formats)
+Found mislabeled XLSX/CSV files, empty last_modified fields, and duplicate formats for files.
 
 ## How to run
 pip install -r requirements.txt
 python extract/extract.py
-
-Used Code Descriptions as the single source for delay codes; it's newer and more complete
